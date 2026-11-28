@@ -6,8 +6,8 @@
   <p>
     <a href="https://edoko-utc.vercel.app"><img src="https://img.shields.io/badge/Site_Web-edoko--utc.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Site Web" /></a>
     <a href="https://addons.mozilla.org/fr/firefox/addon/edoko/"><img src="https://img.shields.io/badge/Firefox_Add--ons-Disponible-FF7139?style=for-the-badge&logo=firefox-browser&logoColor=white" alt="Firefox Add-ons" /></a>
-    <img src="https://img.shields.io/badge/Chrome_Web_Store-Bientôt-4285F4?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Chrome Web Store" />
-    <img src="https://img.shields.io/badge/Microsoft_Edge-Bientôt-0078D7?style=for-the-badge&logo=microsoft-edge&logoColor=white" alt="Microsoft Edge" />
+    <a href="https://chromewebstore.google.com/detail/edoko/ebggkafogecanmekbamookhnnfaeabbd"><img src="https://img.shields.io/badge/Chrome_Web_Store-Disponible-4285F4?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Chrome Web Store" /></a>
+    <a href="https://github.com/May-007/edoko/releases/latest/download/EDOKO_android_v2.2.apk"><img src="https://img.shields.io/badge/Android_APK-Disponible-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android APK" /></a>
   </p>
 
   <p>
@@ -23,7 +23,7 @@
 
 ---
 
-Edoko est une extension de navigateur moderne conçue pour les étudiants de l'Université de Technologie de Compiègne (UTC). Elle regroupe tous les outils numériques indispensables à la vie étudiante dans une interface unique, ultra-rapide, et au design soigné.
+Edoko est une extension de navigateur et une application Android moderne conçue pour les étudiants de l'Université de Technologie de Compiègne (UTC). Elle regroupe tous les outils numériques indispensables à la vie étudiante dans une interface unique, ultra-rapide, et au design soigné.
 
 Finis les dizaines d'onglets ouverts pour consulter son emploi du temps, ses mails ou ses notes : tout est désormais accessible en un clic.
 
@@ -163,6 +163,7 @@ La protection de votre vie privée est le principe fondamental d'Edoko :
 
 - **Moteur** : Pur JavaScript moderne (Vanilla JS), conçu pour être ultra-léger et démarrer instantanément.
 - **Architecture** : Standard **WebExtensions Manifest V3**, compatible avec les navigateurs Chromium et Firefox.
+- **Mobile (Android)** : Application native basée sur **Mozilla GeckoView**, embarquant l'écosystème Edoko.
 - **Design System** : Bento Grid UI, Glassmorphism, animations fluides et thèmes dynamiques (Light / Dark).
 
 ---
@@ -173,8 +174,8 @@ La protection de votre vie privée est le principe fondamental d'Edoko :
 | :--- | :---: | :--- |
 | **🌐 Site Web & Démo** | ✨ En ligne | [Visiter edoko-utc.vercel.app](https://edoko-utc.vercel.app) |
 | **Mozilla Firefox** | ✅ Disponible | [Installer sur Firefox Add-ons](https://addons.mozilla.org/fr/firefox/addon/edoko/) |
-| **Google Chrome** | ⏳ Bientôt | *Validation Chrome Web Store en cours* |
-| **Microsoft Edge** | ⏳ Bientôt | *Validation Edge Add-ons en cours* |
+| **Google Chrome** | ✅ Disponible | [Installer sur le Chrome Web Store](https://chromewebstore.google.com/detail/edoko/ebggkafogecanmekbamookhnnfaeabbd) |
+| **Android (APK)** | ✅ Disponible | [Télécharger EDOKO_android_v2.2.apk](https://github.com/May-007/edoko/releases/latest/download/EDOKO_android_v2.2.apk) |
 
 ---
 
