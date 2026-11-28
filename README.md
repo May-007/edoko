@@ -4,10 +4,10 @@
   <p><b>L'écosystème numérique de l'UTC réinventé dans une interface unique, ultra-rapide et moderne.</b></p>
 
   <p>
-    <a href="https://edoko-utc.vercel.app"><img src="https://img.shields.io/badge/Site_Web-edoko--utc.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Site Web" /></a>
-    <a href="https://addons.mozilla.org/fr/firefox/addon/edoko/"><img src="https://img.shields.io/badge/Firefox_Add--ons-Disponible-FF7139?style=for-the-badge&logo=firefox-browser&logoColor=white" alt="Firefox Add-ons" /></a>
-    <a href="https://chromewebstore.google.com/detail/edoko/ebggkafogecanmekbamookhnnfaeabbd"><img src="https://img.shields.io/badge/Chrome_Web_Store-Disponible-4285F4?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Chrome Web Store" /></a>
-    <a href="https://github.com/May-007/edoko/releases/latest/download/EDOKO_android_v2.2.apk"><img src="https://img.shields.io/badge/Android_APK-Disponible-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android APK" /></a>
+    <a href="https://chromewebstore.google.com/detail/edoko/ebggkafogecanmekbamookhnnfaeabbd"><img src="https://img.shields.io/badge/Télécharger_sur-Chrome_Web_Store-4285F4?style=for-the-badge&logo=google-chrome&logoColor=white&labelColor=1E293B" alt="Télécharger sur Chrome Web Store" /></a>
+    <a href="https://addons.mozilla.org/fr/firefox/addon/edoko/"><img src="https://img.shields.io/badge/Télécharger_sur-Firefox_Add--ons-FF7139?style=for-the-badge&logo=firefox-browser&logoColor=white&labelColor=1E293B" alt="Télécharger sur Firefox Add-ons" /></a>
+    <a href="https://github.com/May-007/edoko/releases/latest/download/EDOKO_android_v2.2.apk"><img src="https://img.shields.io/badge/Télécharger_l'APK-Android_v2.2-3DDC84?style=for-the-badge&logo=android&logoColor=white&labelColor=1E293B" alt="Télécharger l'APK Android" /></a>
+    <a href="https://edoko-utc.vercel.app"><img src="https://img.shields.io/badge/Site_&_Démo-edoko--utc.vercel.app-FFC000?style=for-the-badge&logo=vercel&logoColor=black&labelColor=1E293B" alt="Site Web Edoko" /></a>
   </p>
 
   <p>
